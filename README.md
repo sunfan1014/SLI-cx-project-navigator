@@ -1,0 +1,45 @@
+# 客户体验项目落地指南（开源版）
+
+「海子谈CX ｜ 服务链路数智化」系列 · 认知层导航包。
+
+## 这是什么
+
+本仓库是「客户体验项目落地指南」的开源源码。它帮企业主、服务或体验负责人、项目负责人把客户体验这件事想清楚：路怎么走、坑在哪、先迈哪只脚。按「方法→规划→项目」三段认知路线给判断、给路线、给自检、给避坑；只做认知层，不给字段、阈值、权重、公式、话术模板，也不做断点诊断、不碰真实数据。
+
+配套附表：12 张反差认知钩子卡、三段路线图、十问自测＋六环自检、术语大白话、后续路径回应（用户主动问起时才用），共 5 份，见 `src/navigator/references/`。
+
+本仓库只收 A1，与判断层「客户体验与满意度管理顾问」分仓维护，互不覆盖。
+
+## 目录结构
+
+```
+src/navigator/body.md            专家正文（认知层，完整可读，建议从这份读起）
+src/navigator/references/*.md    附表（钩子卡 / 路线图 / 自检 / 术语 / 后续路径）
+assets/avatar-guide.png          头像（「指南」logo）
+LICENSE                          MIT
+```
+
+## 怎么用
+
+**方式一 · 当方法读**：直接打开 `src/navigator/body.md`，按「三分钟速览」对号入座；想被点醒就挑一两张钩子卡，想自己摸底就走十问与六环自检。
+
+**方式二 · 装成专家**：在 WorkBuddy 或虾评搜索「客户体验项目落地指南」获取。
+
+## 版本
+
+| 项 | 值 |
+|---|---|
+| version | 1.0.5 |
+| repo slug | `SLI-cx-project-navigator` |
+| GitHub | `https://github.com/sunfan1014/SLI-cx-project-navigator` |
+| 虾评 | `https://xiaping.coze.com/skill/3a9d2b23-6008-4f0a-bb7e-81ffea498fa1` |
+
+## 克隆
+
+```bash
+git clone https://github.com/sunfan1014/SLI-cx-project-navigator.git
+```
+
+## 许可
+
+MIT，见 `LICENSE`。
